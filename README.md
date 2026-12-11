@@ -4,9 +4,9 @@ A small app for a Quran memorisation circle: record each session (surah and ayah
 with a grade), track how much each student has memorised, and keep a revision queue that
 brings every portion back on a spaced schedule.
 
-> **Personal portfolio project.** This is a demo I built to practise and show my work in
-> ASP.NET Core and Angular. It is not client work and contains no data from any employer,
-> customer or real student.
+> **Portfolio demo project.** A reference implementation built with AI assistance. It is not
+> client work and not government work, and it contains no data from any employer, customer or
+> real student.
 
 ## Features
 
